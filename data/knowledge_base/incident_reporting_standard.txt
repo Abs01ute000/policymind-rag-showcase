@@ -1,0 +1,11 @@
+INCIDENT REPORTING STANDARD
+
+A severe incident must be reported immediately to the line manager and the incident response coordinator.
+If the incident affects regulated data, the compliance officer must be notified without delay.
+A formal written incident report must be submitted within 24 hours.
+
+The escalation path for a severe incident is:
+1. line manager
+2. incident response coordinator
+3. compliance officer where required
+4. executive notification for critical impact cases

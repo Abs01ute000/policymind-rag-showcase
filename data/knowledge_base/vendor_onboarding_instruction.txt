@@ -1,0 +1,12 @@
+VENDOR ONBOARDING INSTRUCTION
+
+The vendor onboarding package should include:
+- company registration documents
+- tax details
+- bank details
+- signed code of conduct acknowledgment
+- security questionnaire where applicable
+
+The onboarding package is considered incomplete if any mandatory compliance or legal form is missing. Incomplete packages must not be approved.
+
+For strategic vendors, onboarding also requires business continuity verification and risk classification.

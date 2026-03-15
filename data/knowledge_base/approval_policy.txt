@@ -1,0 +1,17 @@
+APPROVAL POLICY
+
+1. Purpose
+This policy defines the mandatory approval workflow for internal projects, contractor engagements, and budget-linked operational initiatives.
+
+2. Mandatory approval steps
+Every contractor engagement must pass through the following stages before work may begin:
+- business owner review
+- legal review
+- finance review
+- final approval by the authorized department head
+
+3. Conditional escalation
+If the total contract value exceeds 50,000 USD or if the work touches confidential systems, additional review by the compliance manager is required.
+
+4. Record keeping
+All approvals must be documented in the internal tracker or by signed email confirmation. Verbal approval is not sufficient.

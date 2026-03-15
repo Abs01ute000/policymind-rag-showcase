@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PolicyMind RAG Showcase</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <div class="eyebrow">RAG / Semantic Search / Grounded Answers</div>
+        <h1>PolicyMind RAG Showcase</h1>
+        <p class="subtitle">Search long formal documents by meaning, retrieve grounded fragments, and generate readable answers with source visibility.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="reindexBtn" class="primary">Reindex Knowledge Base</button>
+        <span id="statusBadge" class="badge">Ready</span>
+      </div>
+    </header>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>Knowledge Base</h2>
+        <p class="muted">Bundled documents used for retrieval.</p>
+        <ul id="documentsList" class="doc-list"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Ask a Question</h2>
+        <p class="muted">Use natural language. The answer will be grounded in retrieved source fragments.</p>
+        <textarea id="questionInput" placeholder="Example: What are the mandatory approval steps before accepting a contractor?"></textarea>
+        <div class="actions">
+          <button id="askBtn" class="primary">Ask</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid two">
+      <div class="card">
+        <h2>Readable Answer</h2>
+        <div id="answerBlock" class="answer empty">No answer yet. Ask a question to see retrieval results.</div>
+        <div id="sourceDocuments" class="source-docs"></div>
+      </div>
+
+      <div class="card">
+        <h2>Retrieved Fragments</h2>
+        <div id="fragmentsBlock" class="fragments empty">Retrieved fragments will appear here.</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <details>
+        <summary>Show raw JSON</summary>
+        <pre id="jsonOutput">{}</pre>
+      </details>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
